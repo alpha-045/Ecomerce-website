@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.art1{
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+.art1::before{
+    content: "";
+    position: absolute;
+    background: rgba(0, 0, 0, 0.7);
+    right: 0;
+    left: 0;
+    bottom: 0;
+    top: 0;
+    z-index: 1;
+    height: 100%;
+}
+.carousel-item img{
+    height: 100vh;
+}
+
+.content{
+    position: absolute;
+    bottom: 200px;
+    z-index: 1000;
+    text-align: center;
+    width: 100%;
+    
+}
+.content h1{
+    font-size: 35px;
+    color: red;
+}
+.content p{
+    font-size: 25px;
+    font-weight: bolder;
+    color: white;
+}
+.content button{
+    padding: 10px;
+    font-size: 25px;
+    font-weight: bolder;
+    color: white;
+    width: 65%;
+    background-color: blue;
+    border-radius: 20px;
+
+}
+
+header{
+    position: fixed;
+    width: 100%;
+    z-index: 1200;
+}
+.navbar-nav{
+    width:40rem;
+}
+.navbar-nav .nav-link{
+    font-weight: bolder;
+    width: 100%;
+    font-size: 25px;
+}

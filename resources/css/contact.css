@@ -1,0 +1,27 @@
+.contact{
+    padding: 35px;
+    gap: 15px;
+ 
+}
+.contact .login{
+    border: 3px dotted;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bolder;
+    text-transform: capitalize;
+}
+.contact .register{
+    border: 3px dotted;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bolder;
+    text-transform: capitalize;
+}
+
+
+@media (max-width:900px) {
+  .contact{
+    flex-direction: column;  
+  }
+
+}
