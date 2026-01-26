@@ -76,10 +76,10 @@ class Manageproduct extends Controller
      */
   public function update(Request $request, $id)
     {
-        // جلب المنتج
+  
         $product = Product::findOrFail($id);
 
-        // Validate البيانات
+      
         $data = $request->validate([
             'name' => 'required|string|max:255',
             'description' => 'nullable|string',
@@ -111,7 +111,7 @@ class Manageproduct extends Controller
     {
           $product = Product::findOrFail($id);
 
-    // حذف الصورة إذا موجودة
+    
     if ($product->image_url && File::exists(public_path('products/' . $product->image_url))) {
         File::delete(public_path('products/' . $product->image_url));
     }
